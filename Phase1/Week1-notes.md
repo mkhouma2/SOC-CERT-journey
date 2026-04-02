@@ -1,28 +1,31 @@
-# Phase 1 - Week 1: SOC Fundamentals
+# Phase 1 - Semaine 1 : Fondations SOC
 
-## Objective: Master threat intelligence basics and SIEM concepts
+## Objectif : Maîtriser les bases de l'intelligence des menaces et des concepts SIEM
 
-### Day 1 - 2 avril 2026
-#### TryHackMe: Pyramid of Pain
-**Status:** Starting now  
-**Goal:** Understand IOC hierarchy and threat intelligence fundamentals
+### Jour 1 - 2 avril 2026
+#### TryHackMe : Blue Team Introduction
+**Statut :** En cours  
+**Objectif :** Comprendre le rôle du SOC et les fondements de la sécurité défensive
 
-**Notes:**
+**Notes :**
+- SOC = Centre d'Opérations de Sécurité
+- Blue Team = Défense, Red Team = Attaque
+- Rôle analyste SOC : trier les alertes, enquêter sur les incidents
 - 
 
-**IOCs discovered:**
-- Hash values: 
-- IP addresses: 
-- Domains: 
+**IOCs découverts :**
+- Adresses IP : 
+- Domaines : 
+- Hashs de fichiers : 
 
-**Tools used:**
-- TryHackMe AttackBox
+**Outils utilisés :**
+- Environnement lab TryHackMe
 - 
 
-**Key learnings:**
+**Apprentissages clés :**
 - 
 
-**Questions for follow-up:**
+**Questions à approfondir :**
 - 
 
-**Next:** Cyber Kill Chain room
+**Prochaine étape :** SOC Team Internals
